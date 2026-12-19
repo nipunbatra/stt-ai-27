@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" fill="none" stroke="#133f41" stroke-width="1.5" stroke-linejoin="round">
+<defs>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" stroke="none" fill="#c4d9cd"/></pattern>
+ <g id="plate"><path d="M60 0L240 88 420 0V14L240 102 60 14Z" fill="#164846"/><path d="M60 0L240 88V102L60 14Z" fill="#67bcaa"/><path d="M60 0L240 -88 420 0 240 88Z" fill="currentColor"/></g>
+ <g id="node"><circle r="8" fill="#fffef8"/><circle r="3" fill="#0b564e" stroke="none"/></g>
+ <g id="pins" stroke-width="5"><path d="M-45 82v22m18 -22v22m18 -22v22m18 -22v22m18 -22v22m18 -22v22"/></g>
+</defs>
+<rect width="480" height="390" fill="url(#dots)" stroke="none"/>
+<g transform="translate(0 277)"><use href="#plate" color="#d7ebe3"/>
+<g transform="matrix(1 .4889 -1 .4889 240 0)" stroke="#398478">
+<path d="M-72 -72H72V72H-72Z M-48 -72V72M-24 -72V72M0 -72V72M24 -72V72M48 -72V72M-72 -48H72M-72 -24H72M-72 0H72M-72 24H72M-72 48H72"/>
+<path fill="#007566" d="M-72 24h24v24h-24ZM-24 48h24v24h-24ZM24 0h24v24h-24ZM48 -48h24v24h-24Z"/></g></g>
+<path d="M60 100V277M420 100V277M240 150V360" stroke-dasharray="4 5"/>
+<g transform="translate(0 188)"><use href="#plate" color="#80d6bc"/>
+<path d="M124 0L208 -38 277 33 356 0 277 -33 208 38 124 0H356M208 -38L277 0 208 38M208 0L277 -33M208 0L277 33"/>
+<use href="#node" x="124"/><use href="#node" x="208" y="-38"/><use href="#node" x="208"/><use href="#node" x="208" y="38"/><use href="#node" x="277" y="-33"/><use href="#node" x="277"/><use href="#node" x="277" y="33"/><use href="#node" x="356"/></g>
+<g transform="translate(0 100)"><use href="#plate" color="#fcfbf2"/>
+<g transform="matrix(.8 .391 -.8 .391 240 0)"><use href="#pins"/><use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+<rect x="-82" y="-82" width="164" height="164" rx="12" fill="#123e40"/><rect x="-82" y="-82" width="164" height="164" rx="12" transform="translate(-10 -10)" fill="#007566"/><rect x="-73" y="-73" width="126" height="126" rx="6" stroke="#84cfb9"/>
+<path d="M-30 -29L-50 -10 -30 9M10 -29L30 -10 10 9M-2 -42L-18 22" stroke="#fffdf2" stroke-width="8"/></g></g>
+</svg>

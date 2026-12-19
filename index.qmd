@@ -1,0 +1,58 @@
+---
+pagetitle: "CS 203 · Software Tools & Techniques for AI · 2027"
+description: "Class times, teaching team and resources for CS 203 at IIT Gandhinagar, Semester II 2026–27."
+---
+
+```{=html}
+<header id="top">
+  <a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#007566" d="M0 9 16 1 32 9 16 17ZM0 13 16 21 32 13V18L16 26 0 18ZM0 22 16 30 32 22V25L16 33 0 25Z"/></svg>CS 203</a>
+  <nav><a href="#schedule">Timetable</a><a href="#team">Team</a><a href="#resources">Resources</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <div class="label">IIT Gandhinagar &nbsp; / &nbsp; Semester II, 2026–27</div>
+      <h1>Software Tools<br>&amp; Techniques <em>for AI</em></h1>
+      <p>Build a machine learning system from raw data to deployment. Learn how to catch bad inputs, reproduce a training run and spot problems in a live model.</p>
+      <a class="cta" href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join course Slack <span>↗</span></a>
+    </div>
+    <img src="figures/stack.svg" width="480" height="390" alt="Three layers of an AI system, from a grid of data through a network of model nodes to a deployed chip.">
+  </div>
+  <section id="schedule">
+    <div><h2>Weekly timetable</h2><small>All times in IST</small></div>
+    <div class="rows">
+      <div><b>Tuesday</b><time>08:30 – 09:50</time><strong>Lab · B1</strong><span>10/105, Jasubhai Auditorium</span></div>
+      <div><b>Wednesday</b><time>14:00 – 15:20</time><strong>Class · I2</strong><span>10/103</span></div>
+      <div><b>Friday</b><time>08:30 – 09:50</time><strong>Lab · B2</strong><span>10/105, Jasubhai Auditorium</span></div>
+    </div>
+  </section>
+  <section id="team">
+    <h2>Teaching team</h2>
+    <div class="team">
+      <div><h3>Instructor</h3><a href="https://nipunbatra.github.io/">Prof. Nipun Batra ↗</a><br><small>Sustainability Lab</small></div>
+      <div><h3>Teaching assistants</h3><ul>
+        <li>Anant Khandelwal</li>
+        <li>Balbir Prasad</li>
+        <li>Durgesh Mishra</li>
+        <li>Jheel Jhala</li>
+        <li>Ojas Gupta</li>
+        <li>Sanjana Mehta</li>
+        <li>Syed Mohd Tashif</li>
+      </ul></div>
+    </div>
+  </section>
+  <section id="resources">
+    <h2>Course essentials</h2>
+    <div>
+      <details open><summary>What should I know before starting?</summary><p>ES 112 (Computing) is required. Familiarity with basic machine learning concepts will help.</p></details>
+      <details><summary>How are the four credits split?</summary><p>CS 203 combines 1.5 lecture hours and 3 practical hours per week, with no separate tutorial. The credit structure is L 1.5 · T 0 · P 3 · C 4.</p></details>
+      <details><summary>What will I learn to do?</summary><p>Collect, label and validate data. Track changes to code and datasets so a teammate can reproduce your results. Package a model, test it automatically and monitor its performance after deployment.</p></details>
+      <details><summary>What can I read alongside the course?</summary>
+        <p>For implementation, start with Aurélien Géron’s <cite>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</cite>. For deployment and monitoring, see Noah Gift and Alfredo Deza’s <cite>Practical MLOps</cite>.</p>
+        <p>Kevin P. Murphy’s <cite>Probabilistic Machine Learning: An Introduction</cite> covers the mathematical background.</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer>CS 203 &nbsp; / &nbsp; IIT Gandhinagar <a href="#top">Back to top ↑</a></footer>
+```

@@ -1,0 +1,12 @@
+project:
+  type: website
+  output-dir: docs
+website:
+  title: "CS 203 · IIT Gandhinagar"
+  search: false
+format:
+  html:
+    theme: none
+    css: course.css
+    toc: false
+    anchor-sections: false
