@@ -3,6 +3,8 @@ project:
   output-dir: docs
 website:
   title: "CS 203 · IIT Gandhinagar"
+  site-url: https://nipunbatra.github.io/stt-ai-27/
+  favicon: figures/favicon.svg
   search: false
 format:
   html:

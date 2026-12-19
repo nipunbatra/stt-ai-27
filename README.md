@@ -1,5 +1,9 @@
 # CS 203 · Semester II, 2026–27
 
+[Course website](https://nipunbatra.github.io/stt-ai-27/)
+
+GitHub Actions renders and publishes the site on every push to `main`. See [deployment runs](https://github.com/nipunbatra/stt-ai-27/actions/workflows/publish.yml).
+
 Edit the homepage in `index.qmd` and the responsive styles in `course.css`.
 
 With Quarto installed, run from this directory:

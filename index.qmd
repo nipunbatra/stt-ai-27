@@ -1,5 +1,5 @@
 ---
-pagetitle: "CS 203 · Software Tools & Techniques for AI · 2027"
+pagetitle: "Software Tools and Techniques for AI · 2027"
 description: "Class times, teaching team and resources for CS 203 at IIT Gandhinagar, Semester II 2026–27."
 ---
 
@@ -12,13 +12,13 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
   <h1>Software Tools and Techniques for AI</h1>
   <nav aria-label="Course">
     <a href="#schedule">Timetable</a>
-    <a href="#team">Teaching team</a>
+    <a href="#team">Team</a>
     <a href="#resources">Reading</a>
-    <a href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join course Slack <span aria-hidden="true">↗</span></a>
+    <a href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join Slack <span aria-hidden="true">↗</span></a>
   </nav>
   <div class="page">
     <article>
-      <p class="intro">CS 203 covers the software engineering behind machine learning. The weekly labs focus on data quality, reproducible experiments and the practical work of running a model in production.</p>
+      <p class="intro">In CS 203, we follow a machine learning project from the first dataset to a running service. Each week includes one class and two labs.</p>
       <section id="schedule">
         <h2>Weekly timetable</h2>
         <table aria-label="Class and lab times">
@@ -33,7 +33,7 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
       </section>
       <section id="course">
         <h2>Course outline</h2>
-        <p>We begin with collecting, labelling and checking data. In the lab, we track changes to the dataset and training code so that we can trace a result back to a particular experiment. We then package a model as a service, write automated tests and monitor its predictions after deployment.</p>
+        <p>We collect and label data, check it for errors and track changes to the training code. The aim is for another person to be able to reproduce an experiment. We then package the model as a service, write automated tests and monitor its predictions after deployment.</p>
         <p><strong>Prerequisite</strong> &nbsp; ES 112 (Computing). Familiarity with basic machine learning concepts is helpful.</p>
       </section>
     </article>
@@ -51,8 +51,7 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
         <li>Sanjana Mehta</li>
         <li>Syed Mohd Tashif</li>
       </ul>
-      <h2>Credits</h2>
-      <div>4 credits</div>
+      <h2>4 credits</h2>
       <div class="note">L 1.5 &nbsp; T 0 &nbsp; P 3 &nbsp; C 4</div>
     </aside>
     <section id="resources">
@@ -65,5 +64,5 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
     </section>
   </div>
 </main>
-<footer>Computer Science and Engineering, IIT Gandhinagar <a href="#top">Back to top ↑</a></footer>
+<footer><span>Computer Science and Engineering, IIT Gandhinagar</span> <a href="https://github.com/nipunbatra/stt-ai-27">GitHub ↗</a></footer>
 ```
