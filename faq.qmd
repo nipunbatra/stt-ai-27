@@ -1,0 +1,17 @@
+---
+pagetitle: "Frequently asked questions · 2027"
+---
+
+```{=html}
+<main class="subpage">
+<h2>Frequently asked questions</h2>
+<h3>What background do I need?</h3>
+<p>ES 112 (Computing) is required. Basic familiarity with machine learning will help.</p>
+<h3>When and where do we meet?</h3>
+<p>Wednesday classes are in 10/103. Tuesday and Friday labs are in Jasubhai Auditorium. See the <a href="schedule.html">schedule</a> for times and breaks.</p>
+<h3>Where should I ask a question?</h3>
+<p>Use the course Slack for questions that other students might share. For a personal matter, select a name in the <a href="index.html#team">TA directory</a> to email that person directly.</p>
+<h3>How many quizzes count?</h3>
+<p>The 2027 policy is still being decided. Check the <a href="grading.html">grading page</a> for updates.</p>
+</main>
+```

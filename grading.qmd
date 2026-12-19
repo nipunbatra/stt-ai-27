@@ -1,0 +1,19 @@
+---
+pagetitle: "Grading policy · 2027"
+---
+
+```{=html}
+<main class="subpage">
+<h2>Grading policy</h2>
+<p>The grading policy for 2027 is pending confirmation. The figures below describe the 2026 offering only.</p>
+<h3>Previous offering · 2026</h3>
+<table aria-label="2026 grading breakdown">
+<thead><tr><th>Component</th><th>Weight</th></tr></thead>
+<tbody>
+<tr><th scope="row">Lab assignments with vivas</th><td>48%</td></tr>
+<tr><th scope="row">Quizzes · best three of four</th><td>42%</td></tr>
+<tr><th scope="row">Attendance</th><td>10%</td></tr>
+</tbody></table>
+<p>We’ll announce the 2027 weights, attendance rules and deadlines here and on the course Slack.</p>
+</main>
+```

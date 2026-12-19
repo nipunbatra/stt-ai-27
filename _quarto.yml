@@ -12,3 +12,5 @@ format:
     css: course.css
     toc: false
     anchor-sections: false
+    include-before-body: _header.html
+    include-after-body: _footer.html

@@ -14,4 +14,4 @@ quarto preview
 
 Run `quarto render` to build the static site in `docs/`. The generated directory is ignored by Git. Serve its contents at the site root or a subpath.
 
-Before the term starts, check the timetable and TA assignments against any departmental revisions. Replace the Slack link destination in `index.qmd` when the invite expires.
+Before the term starts, check the timetable and TA assignments against any departmental revisions. Edit the shared navigation and Slack link in `_header.html` when the invite expires.

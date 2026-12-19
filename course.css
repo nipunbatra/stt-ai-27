@@ -112,3 +112,21 @@ section, aside { scroll-margin-top: 1.5rem }
   article, #resources { font-size: 16px }
 }
 @media (max-width: 355px) { aside ul { columns: 1 } nav { font-size: 12px } }
+
+nav a[aria-current] { font-weight: 600; color: var(--wine); text-decoration: underline; text-underline-offset: .48em }
+aside li a { color: var(--ink); text-decoration-color: #bcb5af }
+aside li a:hover { text-decoration-color: currentColor }
+.subpage { max-width: 700px; margin: 40px 0 60px; font-size: 17px }
+.subpage h2 { font-size: 32px; margin-top: 0 }
+.subpage h3 { margin: 1.6em 0 .35em; font-size: 1em; font-weight: 600 }
+.subpage table { margin: 0 0 1.25em }
+.subpage th { text-align: left; padding-right: 1em }
+.subpage td { text-align: right }
+@media (max-width: 540px) {
+  .subpage { margin: 28px 0; font-size: 16px }
+  .subpage h2 { font-size: 27px }
+  .subpage table { font-size: 14px }
+  .subpage th { width: 43% }
+  nav { font-size: clamp(11px, 3.25vw, 14px) }
+  nav a:last-child span { display: none }
+}

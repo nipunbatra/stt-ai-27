@@ -1,0 +1,18 @@
+<header id="top">
+  <div><b>CS 203</b> <span>IIT Gandhinagar</span></div>
+  <span>Semester II, 2026–27</span>
+</header>
+  <h1>Software Tools and Techniques for AI</h1>
+  <nav aria-label="Course">
+    <a href="index.html">Overview</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="grading.html">Grading</a>
+    <a href="faq.html">FAQs</a>
+    <a href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join Slack <span aria-hidden="true">↗</span></a>
+  </nav>
+<script>
+  const page = location.pathname.split('/').pop() || 'index.html';
+  for (const tab of document.querySelectorAll('nav a')) {
+    if (tab.href.split('/').pop() === page) tab.setAttribute('aria-current', 'page');
+  }
+</script>

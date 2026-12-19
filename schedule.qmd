@@ -1,0 +1,23 @@
+---
+pagetitle: "Lecture schedule · 2027"
+---
+
+```{=html}
+<main class="subpage">
+<h2>Lecture schedule</h2>
+<p>Class meets on Wednesdays from 14:00 to 15:20 in 10/103. Labs meet on Tuesdays and Fridays from 08:30 to 09:50 in Jasubhai Auditorium (10/105). All times are IST.</p>
+<h3>Semester dates</h3>
+<table aria-label="Semester dates for 2027">
+<tbody>
+<tr><th scope="row">5 and 6 January</th><td>First scheduled lab and class, respectively</td></tr>
+<tr><th scope="row">26 January</th><td>Republic Day · no Tuesday lab</td></tr>
+<tr><th scope="row">19–24 February</th><td>Examination I</td></tr>
+<tr><th scope="row">10 March</th><td>Id-ul-Fitr · no Wednesday class</td></tr>
+<tr><th scope="row">20–28 March</th><td>Mid-semester recess</td></tr>
+<tr><th scope="row">22 April</th><td>Last day of instruction at IITGN</td></tr>
+<tr><th scope="row">23–30 April</th><td>Examination II</td></tr>
+</tbody>
+</table>
+<p class="note">See the <a href="https://iitgn.ac.in/academics/calendar/acadcal-2026-27">IITGN academic calendar</a>. Weekly topics and any changes to meeting times will appear here.</p>
+</main>
+```
