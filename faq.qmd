@@ -11,6 +11,8 @@ pagetitle: "Frequently asked questions · 2027"
 <p>Wednesday classes are in 10/103. Tuesday and Friday labs are in Jasubhai Auditorium. See the <a href="schedule.html">schedule</a> for times and breaks.</p>
 <h3>Where should I ask a question?</h3>
 <p>Use the course Slack for questions that other students might share. For a personal matter, select a name in the <a href="index.html#team">TA directory</a> to email that person directly.</p>
+<h3>When are assignments due?</h3>
+<p>See the <a href="schedule.html#assessments">assessment calendar</a> for proposed releases, submissions, vivas and quizzes.</p>
 <h3>How many quizzes count?</h3>
 <p>The 2027 policy is still being decided. Check the <a href="grading.html">grading page</a> for updates.</p>
 </main>

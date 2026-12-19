@@ -1,11 +1,16 @@
 ---
-pagetitle: "Lecture schedule · 2027"
+pagetitle: "Course schedule · 2027"
 ---
 
 ```{=html}
 <main class="subpage">
-<h2>Lecture schedule</h2>
+<h2>Course schedule</h2>
 <p>Class meets on Wednesdays from 14:00 to 15:20 in 10/103. Labs meet on Tuesdays and Fridays from 08:30 to 09:50 in Jasubhai Auditorium (10/105). All times are IST.</p>
+```
+
+{{< include _assessments.html >}}
+
+```{=html}
 <h3>Semester dates</h3>
 <table aria-label="Semester dates for 2027">
 <tbody>

@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - assessments.ics
 website:
   title: "CS 203 · IIT Gandhinagar"
   site-url: https://nipunbatra.github.io/stt-ai-27/
