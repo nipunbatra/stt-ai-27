@@ -1,53 +1,111 @@
-:root{--ink:#123638;--green:#006f60;--line:#ccd8d0;--muted:#476365}
-*{box-sizing:border-box}
-body{margin:auto;width:min(1160px,90%);background:#fafaf5;color:var(--ink);font:17px/1.55 "Helvetica Neue",Arial,sans-serif}
-#top,nav,footer,.brand,.cta{display:flex;align-items:center;gap:clamp(15px,3vw,40px)}
-#top,footer{justify-content:space-between;padding:24px 0;font-size:15px}
-#top{border-bottom:1px solid var(--line)}
-.brand{gap:10px;font-weight:750;font-size:22px;letter-spacing:-.04em}
-a{color:var(--green);text-decoration:none}
-#top a{color:inherit}
-a:hover,summary:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
-.hero,section,.team,.rows>div{display:grid;align-items:center}
-.hero{grid-template-columns:56% 44%;padding:clamp(42px,5vw,76px) 0}
-img{width:100%;height:auto}
-.label,h3{color:var(--green);font:600 13px/1.6 Menlo,monospace;text-transform:uppercase;letter-spacing:.065em}
-h1,h2{letter-spacing:-.055em;line-height:1.06;margin:0}
-h1{font-size:clamp(38px,5.1vw,68px);margin:22px 0}
-em{font-family:Georgia,serif;font-weight:400;color:var(--green);white-space:nowrap}
-p,small,footer,.rows span{color:var(--muted)}
-.hero p{max-width:50ch;font-size:clamp(17px,1.45vw,20px);margin:0 6% 28px 0}
-.cta{display:inline-flex;padding:13px 21px;background:var(--green);color:white;border-radius:7px;font-size:16px;font-weight:550;gap:24px;transition:transform .2s}
-.cta:hover{color:white;background:var(--ink);transform:translateY(-2px);text-decoration:none}
-section{grid-template-columns:30% 70%;align-items:start;border-top:1px solid var(--ink);padding:40px 0 48px}
-h2{font-size:clamp(26px,2.45vw,34px);margin-bottom:10px}
-.rows>div{grid-template-columns:19% 22% 20% 39%;padding:16px 0}
-.rows>div:first-child,details:first-child summary{padding-top:0}
-.rows>div+div,details+details,footer{border-top:1px solid var(--line)}
-time,.rows span{font-size:15px;font-variant-numeric:tabular-nums}
-strong{color:var(--green);font-size:15px}
-.team{grid-template-columns:35% 65%;align-items:start}
-h3{margin:0 0 12px}
-ul{margin:0;padding:0;list-style:none;columns:2;line-height:1.95}
-summary{cursor:pointer;display:flex;justify-content:space-between;font-weight:550;padding:16px 0;gap:20px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--green)}
-details[open] summary:after{content:"−"}
-details p{margin:0 0 20px;max-width:65ch}
-@media(max-width:940px){
-section{grid-template-columns:1fr;gap:24px}
-.hero{grid-template-columns:60% 40%}
+:root {
+  --ink: #262523;
+  --wine: #842c36;
+  --muted: #68635d;
+  --line: #d8d4cc;
+  --serif: Georgia, "Times New Roman", serif;
 }
-@media(max-width:740px){
-#top,footer,nav{font-size:13px;gap:12px}
-.brand{font-size:16px;gap:6px}.brand svg{width:22px}
-.hero,.team{grid-template-columns:1fr;gap:26px}
-h1{font-size:9.5vw}
-.label{font-size:11px;letter-spacing:.025em}
-img{max-width:330px;justify-self:center}
-.rows>div{grid-template-columns:1fr auto;gap:6px}
-.rows span{text-align:right;font-size:13px}
-section{padding:30px 0}
-ul{columns:2;font-size:15px}
+body {
+  margin: 0 auto;
+  width: min(92%, 980px);
+  background: #fffefa;
+  color: var(--ink);
+  font: 16px/1.55 "Helvetica Neue", Arial, sans-serif;
 }
-@media(max-width:390px){#top{flex-wrap:wrap}nav{width:100%;justify-content:space-between}ul{columns:1}}
+#top, nav, footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 15px;
+}
+#top {
+  border-top: 4px solid var(--wine);
+  padding-top: 24px;
+  color: var(--muted);
+}
+#top b {
+  font: bold 20px var(--serif);
+  color: var(--wine);
+  margin-right: 12px;
+}
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: normal;
+  line-height: 1.14;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(36px, 5.25vw, 56px);
+  letter-spacing: -.035em;
+  margin: 24px 0 26px;
+}
+h2 {
+  font-size: 27px;
+  letter-spacing: -.02em;
+  margin: 1.2em 0 .48em;
+}
+nav {
+  border-block: 1px solid #89847c;
+  justify-content: flex-start;
+  gap: 2rem;
+  padding: 11px 0;
+}
+a { color: var(--wine); text-underline-offset: .22em; text-decoration-thickness: 1px }
+nav a { text-decoration: none; color: inherit }
+nav a:last-child { margin-left: auto; color: var(--wine); font-weight: 600 }
+a:hover, a:focus-visible { text-decoration: underline; color: #59141d }
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 26%;
+  column-gap: 6%;
+  margin: 40px 0 56px;
+}
+article, #resources { font: 18px/1.58 var(--serif) }
+p { margin: 0 0 .85em; text-wrap: pretty }
+.intro { font-size: 21px; line-height: 1.5 }
+aside {
+  border-left: 1px solid var(--line);
+  padding-left: 14%;
+  align-self: start;
+}
+aside h2 { font-size: 21px; margin: 1.55em 0 .55em; color: var(--wine) }
+aside h2:first-child { margin-top: .2em }
+ul { list-style: none; margin: 0; padding: 0 }
+aside li { line-height: 1.88 }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font: 16px/1.45 "Helvetica Neue", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+th, td { padding: .56em 0; border-bottom: 1px solid var(--line); font-weight: normal }
+thead th { color: var(--muted); font-size: .89em; border-color: #89847c }
+tr > :last-child { text-align: right }
+.note, footer { color: var(--muted); font: 14px/1.55 "Helvetica Neue", Arial, sans-serif }
+p.note { margin: .7em 0 0 }
+#resources li { margin-bottom: .7em; padding-left: 1.25em; text-indent: -1.25em }
+footer { border-top: 1px solid var(--line); padding: 20px 0 32px; gap: 1em }
+footer a { white-space: nowrap }
+section, aside { scroll-margin-top: 1.5rem }
+@media (max-width: 760px) {
+  body { width: 90% }
+  .page { display: block; margin: 26px 0 34px }
+  aside { border: 0; border-block: 1px solid var(--line); margin-top: 30px; padding: 20px 0 }
+  aside ul { columns: 2 }
+  aside h2 { margin-top: 1em }
+  .intro { font-size: 19px }
+  nav { gap: 14px; flex-wrap: wrap }
+  h1 { font-size: clamp(34px, 7.7vw, 44px); margin: 20px 0 }
+}
+@media (max-width: 540px) {
+  #top, nav, footer, .note { font-size: 13px }
+  #top b { display: block; margin-bottom: 3px }
+  #top { align-items: end; padding-top: 16px }
+  nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; padding: 4px 0 }
+  nav a { padding: 7px 0 }
+  nav a:last-child { margin-left: 0 }
+  table { font-size: clamp(12px, 3.5vw, 16px) }
+  aside li { font-size: 15px }
+}
+@media (max-width: 355px) { aside ul { columns: 1 } }

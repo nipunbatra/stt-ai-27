@@ -5,32 +5,44 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
 
 ```{=html}
 <header id="top">
-  <a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#007566" d="M0 9 16 1 32 9 16 17ZM0 13 16 21 32 13V18L16 26 0 18ZM0 22 16 30 32 22V25L16 33 0 25Z"/></svg>CS 203</a>
-  <nav><a href="#schedule">Timetable</a><a href="#team">Team</a><a href="#resources">Resources</a></nav>
+  <div><b>CS 203</b> <span>IIT Gandhinagar</span></div>
+  <span>Semester II, 2026–27</span>
 </header>
 <main>
-  <div class="hero">
-    <div>
-      <div class="label">IIT Gandhinagar &nbsp; / &nbsp; Semester II, 2026–27</div>
-      <h1>Software Tools<br>&amp; Techniques <em>for AI</em></h1>
-      <p>Build a machine learning system from raw data to deployment. Learn how to catch bad inputs, reproduce a training run and spot problems in a live model.</p>
-      <a class="cta" href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join course Slack <span>↗</span></a>
-    </div>
-    <img src="figures/stack.svg" width="480" height="390" alt="Three layers of an AI system, from a grid of data through a network of model nodes to a deployed chip.">
-  </div>
-  <section id="schedule">
-    <div><h2>Weekly timetable</h2><small>All times in IST</small></div>
-    <div class="rows">
-      <div><b>Tuesday</b><time>08:30 – 09:50</time><strong>Lab · B1</strong><span>10/105, Jasubhai Auditorium</span></div>
-      <div><b>Wednesday</b><time>14:00 – 15:20</time><strong>Class · I2</strong><span>10/103</span></div>
-      <div><b>Friday</b><time>08:30 – 09:50</time><strong>Lab · B2</strong><span>10/105, Jasubhai Auditorium</span></div>
-    </div>
-  </section>
-  <section id="team">
-    <h2>Teaching team</h2>
-    <div class="team">
-      <div><h3>Instructor</h3><a href="https://nipunbatra.github.io/">Prof. Nipun Batra ↗</a><br><small>Sustainability Lab</small></div>
-      <div><h3>Teaching assistants</h3><ul>
+  <h1>Software Tools and Techniques for AI</h1>
+  <nav aria-label="Course">
+    <a href="#schedule">Timetable</a>
+    <a href="#team">Teaching team</a>
+    <a href="#resources">Reading</a>
+    <a href="https://join.slack.com/t/stt-ai-27/shared_invite/zt-4lp7ho4wg-oTIJ63YceUAkhqo1ZmNROw">Join course Slack <span aria-hidden="true">↗</span></a>
+  </nav>
+  <div class="page">
+    <article>
+      <p class="intro">CS 203 covers the software engineering behind machine learning. The weekly labs focus on data quality, reproducible experiments and the practical work of running a model in production.</p>
+      <section id="schedule">
+        <h2>Weekly timetable</h2>
+        <table aria-label="Class and lab times">
+          <thead><tr><th>Day</th><th>Time (IST)</th><th>Session</th><th>Room</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Tuesday</th><td>08:30–09:50</td><td>Lab · B1</td><td>10/105</td></tr>
+            <tr><th scope="row">Wednesday</th><td>14:00–15:20</td><td>Class · I2</td><td>10/103</td></tr>
+            <tr><th scope="row">Friday</th><td>08:30–09:50</td><td>Lab · B2</td><td>10/105</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Both labs meet in Jasubhai Auditorium (10/105).</p>
+      </section>
+      <section id="course">
+        <h2>Course outline</h2>
+        <p>We begin with collecting, labelling and checking data. In the lab, we track changes to the dataset and training code so that we can trace a result back to a particular experiment. We then package a model as a service, write automated tests and monitor its predictions after deployment.</p>
+        <p><strong>Prerequisite</strong> &nbsp; ES 112 (Computing). Familiarity with basic machine learning concepts is helpful.</p>
+      </section>
+    </article>
+    <aside id="team" aria-label="Teaching team">
+      <h2>Instructor</h2>
+      <a href="https://nipunbatra.github.io/">Prof. Nipun Batra</a>
+      <div class="note">Sustainability Lab</div>
+      <h2>Teaching assistants</h2>
+      <ul>
         <li>Anant Khandelwal</li>
         <li>Balbir Prasad</li>
         <li>Durgesh Mishra</li>
@@ -38,21 +50,20 @@ description: "Class times, teaching team and resources for CS 203 at IIT Gandhin
         <li>Ojas Gupta</li>
         <li>Sanjana Mehta</li>
         <li>Syed Mohd Tashif</li>
-      </ul></div>
-    </div>
-  </section>
-  <section id="resources">
-    <h2>Course essentials</h2>
-    <div>
-      <details open><summary>What should I know before starting?</summary><p>ES 112 (Computing) is required. Familiarity with basic machine learning concepts will help.</p></details>
-      <details><summary>How are the four credits split?</summary><p>CS 203 combines 1.5 lecture hours and 3 practical hours per week, with no separate tutorial. The credit structure is L 1.5 · T 0 · P 3 · C 4.</p></details>
-      <details><summary>What will I learn to do?</summary><p>Collect, label and validate data. Track changes to code and datasets so a teammate can reproduce your results. Package a model, test it automatically and monitor its performance after deployment.</p></details>
-      <details><summary>What can I read alongside the course?</summary>
-        <p>For implementation, start with Aurélien Géron’s <cite>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</cite>. For deployment and monitoring, see Noah Gift and Alfredo Deza’s <cite>Practical MLOps</cite>.</p>
-        <p>Kevin P. Murphy’s <cite>Probabilistic Machine Learning: An Introduction</cite> covers the mathematical background.</p>
-      </details>
-    </div>
-  </section>
+      </ul>
+      <h2>Credits</h2>
+      <div>4 credits</div>
+      <div class="note">L 1.5 &nbsp; T 0 &nbsp; P 3 &nbsp; C 4</div>
+    </aside>
+    <section id="resources">
+      <h2>Suggested reading</h2>
+      <ul>
+        <li>Aurélien Géron, <cite>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</cite>. O’Reilly.</li>
+        <li>Noah Gift and Alfredo Deza, <cite>Practical MLOps</cite>. O’Reilly.</li>
+        <li>Kevin P. Murphy, <cite>Probabilistic Machine Learning: An Introduction</cite>. MIT Press.</li>
+      </ul>
+    </section>
+  </div>
 </main>
-<footer>CS 203 &nbsp; / &nbsp; IIT Gandhinagar <a href="#top">Back to top ↑</a></footer>
+<footer>Computer Science and Engineering, IIT Gandhinagar <a href="#top">Back to top ↑</a></footer>
 ```
